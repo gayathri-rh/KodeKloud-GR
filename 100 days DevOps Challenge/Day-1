@@ -1,0 +1,8 @@
+To accommodate the backup agent tool's specifications, the system admin team at xFusionCorp Industries requires the creation of a user with a non-interactive shell. Here's your task:
+Create a user named anita with a non-interactive shell on App Server 1.
+
+Soln:
+  1. SSH into App Server 1 : ssh stapp01 [stapp01-given]
+  2. Create user and non-interactive shell: sudo useradd -s /sbin/nologin anita
+  3. Check: cat /etc/passwd 
+  4. Output : /home/anita:/sbin/nologin
