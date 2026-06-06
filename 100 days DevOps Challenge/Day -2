@@ -1,0 +1,8 @@
+As part of the temporary assignment to the Nautilus project, a developer named rose requires access for a limited duration. To ensure smooth access management, a temporary user account with an expiry date is needed. Here's what you need to do:
+
+Create a user named rose on App Server 1 in Stratos Datacenter. Set the expiry date to 2027-01-28, ensuring the user is created in lowercase as per standard protocol.
+
+Soln:
+ step-1: ssh stapp01
+ step-2: useradd rose
+ step-3: chage -E 2027-01-28 roses
